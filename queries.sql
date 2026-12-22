@@ -10,7 +10,7 @@ UPDATE tasks
 SET status_id = (SELECT id FROM status WHERE name = 'in progress')
 WHERE id = 1;
 
--- 4. КОтримати список користувачів, які не мають жодного завдання. 
+-- 4. Отримати список користувачів, які не мають жодного завдання. 
 SELECT * FROM users
 WHERE id NOT IN (SELECT DISTINCT user_id FROM tasks);
 
@@ -29,7 +29,7 @@ DELETE FROM tasks WHERE id = 1;
 -- 8. Знайти користувачів з певною електронною поштою.
 SELECT * FROM users WHERE email LIKE '%@example.com';
 
--- 9. Отримати кількість завдань для кожного статусу.
+-- 9. Оновити ім'я користувача.
 UPDATE users SET fullname = 'New Name' WHERE id = 1;
 
 -- 10. Отримати кількість завдань для кожного статусу.
